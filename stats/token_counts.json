@@ -1,0 +1,95 @@
+{
+  "tokenizer": "gpt2",
+  "tokenizer_library": "tiktoken",
+  "computed_at": "2026-04-28 15:26:29 CDT",
+  "totals": {
+    "tokens": 2577917832,
+    "files_counted": 47149
+  },
+  "by_collection": {
+    "01_git_repos": {
+      "tokens": 1385330601,
+      "files_counted": 4626
+    },
+    "02_corpus_corporum": {
+      "tokens": 805812796,
+      "files_counted": 9948
+    },
+    "03_gutenberg": {
+      "tokens": 2525770,
+      "files_counted": 8
+    },
+    "04_direct_downloads": {
+      "tokens": 5749302,
+      "files_counted": 1228
+    },
+    "05_ccel": {
+      "tokens": 0,
+      "files_counted": 0
+    },
+    "06_catholic_encyclopedia": {
+      "tokens": 0,
+      "files_counted": 0
+    },
+    "07_latin_and_franciscan": {
+      "tokens": 0,
+      "files_counted": 0
+    },
+    "08_liturgical_and_hymns": {
+      "tokens": 32213481,
+      "files_counted": 31126
+    },
+    "09_archive_and_misc": {
+      "tokens": 0,
+      "files_counted": 0
+    },
+    "11_catholic_bible": {
+      "tokens": 0,
+      "files_counted": 0
+    },
+    "12_english_catholic_thinkers": {
+      "tokens": 0,
+      "files_counted": 0
+    },
+    "13_mystics": {
+      "tokens": 0,
+      "files_counted": 0
+    },
+    "14_liturgical_expansion": {
+      "tokens": 0,
+      "files_counted": 0
+    },
+    "15_late_scholastics": {
+      "tokens": 0,
+      "files_counted": 0
+    },
+    "16_patrologia_graeca": {
+      "tokens": 343972399,
+      "files_counted": 159
+    },
+    "17_modern_magisterium": {
+      "tokens": 2313483,
+      "files_counted": 54
+    }
+  },
+  "by_language": {
+    "Latin": 1367808035,
+    "Greek": 738685928,
+    "English": 292600162,
+    "Other": 178823699
+  },
+  "by_era": {
+    "Mixed": 1393605673,
+    "Patristic/Medieval": 805812796,
+    "Patristic": 343972399,
+    "Modern (reference)": 0,
+    "Medieval/Scholastic": 0,
+    "Mixed (liturgical)": 32213481,
+    "Medieval": 0,
+    "Mixed (scripture)": 0,
+    "Modern (19th-20th c.)": 0,
+    "Counter-Reformation": 0,
+    "Counter-Reformation/Early Modern": 0,
+    "Modern (20th-21st c.)": 2313483
+  }
+}

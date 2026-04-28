@@ -1,0 +1,28 @@
+{
+  "corpus": "CatholicCorpus.org",
+  "source_name": "The Catholic Encyclopedia (1913 Edition, 15 Volumes)",
+  "source_url": "https://www.newadvent.org/cathen/",
+  "upstream_url": "https://www.newadvent.org",
+  "description": "Complete transcription of the 1913 Catholic Encyclopedia, originally published by Robert Appleton Company / The Encyclopedia Press. Contains approximately 10,000+ articles covering doctrine, saints, liturgy, history, philosophy, and all domains of Catholic knowledge.",
+  "language": "English",
+  "date_downloaded": "2026-03-31",
+  "license": "Public Domain (text content)",
+  "license_url": null,
+  "license_details": "The 1913 Catholic Encyclopedia was published 1907-1913 by Robert Appleton Company, New York. All original editors deceased >70 years. Text content is public domain. Kevin Knight / NewAdvent.org holds copyright on HTML formatting only — we extract raw PD text content only.",
+  "attribution_required": false,
+  "attribution_text": null,
+  "credit": {
+    "digitized_by": "Kevin Knight and NewAdvent.org volunteers",
+    "digitizer_url": "https://www.newadvent.org",
+    "original_author": "Various contributors (Catholic scholars, theologians, historians)",
+    "translator": null,
+    "editor": "Charles G. Herbermann, Edward A. Pace, Conde B. Pallen, Thomas J. Shahan, John J. Wynne SJ",
+    "publisher": "Robert Appleton Company / The Encyclopedia Press (New York, 1907-1913)",
+    "publication_year": "1907-1913",
+    "thank_you": "The complete transcription of the 1913 Catholic Encyclopedia was accomplished by Kevin Knight and an army of volunteers at NewAdvent.org — a monumental, decades-long effort that has made this essential reference work freely accessible to millions."
+  },
+  "format": "Plain text (extracted from HTML)",
+  "estimated_words": "10,000,000-12,000,000",
+  "article_count": "10000+",
+  "notes": "Also available on Wikisource. We source from NewAdvent for completeness and accessibility."
+}

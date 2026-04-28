@@ -1,0 +1,27 @@
+{
+  "corpus": "CatholicCorpus.org",
+  "source_name": "Corpus Corporum — Repositorium operum Latinorum apud universitatem Turicensem",
+  "source_url": "https://mlat.uzh.ch",
+  "upstream_url": "https://mlat.uzh.ch",
+  "description": "Comprehensive repository of Latin texts including the complete Patrologia Latina (Migne), totaling 215M+ words of Latin across ecclesiastical, medieval, classical, and neo-Latin collections",
+  "language": "Latin (primary), Greek (secondary — ~11M words)",
+  "date_downloaded": "2026-03-31",
+  "license": "Non-commercial use permitted; CC-BY for software components",
+  "license_url": null,
+  "license_details": "Corpus Corporum permits non-commercial use of TEI XML text data for research. The underlying Migne PL texts (published 1844–1865) are public domain. The digital TEI XML encoding represents significant scholarly work by the Zurich team.",
+  "attribution_required": true,
+  "attribution_text": "Latin texts provided by Corpus Corporum (mlat.uzh.ch), a project of Prof. Philipp Roelli at the University of Zurich.",
+  "credit": {
+    "digitized_by": "Prof. Philipp Roelli and the Corpus Corporum team, University of Zurich",
+    "digitizer_url": "https://mlat.uzh.ch",
+    "original_author": "Various (Church Fathers, medieval Latin authors)",
+    "translator": null,
+    "editor": "Jacques-Paul Migne (Patrologia Latina, 1844–1865); various critical editors",
+    "publisher": "Migne (Paris, 1844–1865); University of Zurich (digital edition)",
+    "publication_year": "1844–1865 (Migne originals); 2010s–present (digital corpus)",
+    "thank_you": "The Corpus Corporum project represents years of dedicated work by Prof. Philipp Roelli and his team at the University of Zurich, transforming the vast Patrologia Latina and other Latin collections into structured, machine-readable TEI XML — an extraordinary contribution to digital humanities and Latin NLP research."
+  },
+  "format": "TEI XML, plain text",
+  "estimated_words": "55,000,000–113,000,000 (Patrologia Latina); 215,000,000+ (full repository)",
+  "notes": "This is the premier open-access source for the Patrologia Latina. Avoids the ProQuest/Chadwyck-Healey PLD, which has a separate database copyright on its re-keyed SGML text. Also avoids DCO (Documenta Catholica Omnia), which prohibits robotic scraping."
+}

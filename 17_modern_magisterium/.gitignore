@@ -1,0 +1,8 @@
+# Downloaded texts from vatican.va are COPYRIGHTED (LEV / USCCB).
+# The CatholicCorpus project publishes only the download CODE, never output.
+# Never commit anything from this folder except the code itself.
+
+*
+!.gitignore
+!README.md
+!download_script.py

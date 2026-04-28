@@ -1,0 +1,131 @@
+# ============================================================
+# Downloaded corpus data (35.9 GB)
+# The GitHub repo contains scripts, docs, and metadata ONLY.
+# The actual data lives on Hugging Face:
+#   huggingface.co/datasets/catholiccorpus/catholiccorpus
+# ============================================================
+
+# All downloaded content inside task folders
+# (keeps download_script.py and _source.json but excludes actual data)
+01_git_repos/*
+!01_git_repos/download_script.py
+!01_git_repos/_source.json
+
+02_corpus_corporum/*
+!02_corpus_corporum/download_script.py
+!02_corpus_corporum/_source.json
+
+03_gutenberg/*
+!03_gutenberg/download_script.py
+!03_gutenberg/_source.json
+
+04_direct_downloads/*
+!04_direct_downloads/download_script.py
+!04_direct_downloads/_source.json
+
+05_ccel/*
+!05_ccel/download_script.py
+!05_ccel/_source.json
+
+06_catholic_encyclopedia/*
+!06_catholic_encyclopedia/download_script.py
+!06_catholic_encyclopedia/_source.json
+
+07_latin_and_franciscan/*
+!07_latin_and_franciscan/download_script.py
+!07_latin_and_franciscan/_source.json
+
+08_liturgical_and_hymns/*
+!08_liturgical_and_hymns/download_script.py
+!08_liturgical_and_hymns/_source.json
+
+09_archive_and_misc/*
+!09_archive_and_misc/download_script.py
+!09_archive_and_misc/_source.json
+
+11_catholic_bible/*
+!11_catholic_bible/download_script.py
+!11_catholic_bible/_source.json
+
+12_english_catholic_thinkers/*
+!12_english_catholic_thinkers/download_script.py
+!12_english_catholic_thinkers/_source.json
+
+13_mystics/*
+!13_mystics/download_script.py
+!13_mystics/_source.json
+
+14_liturgical_expansion/*
+!14_liturgical_expansion/download_script.py
+!14_liturgical_expansion/_source.json
+
+15_late_scholastics/*
+!15_late_scholastics/download_script.py
+!15_late_scholastics/_source.json
+
+16_patrologia_graeca/*
+!16_patrologia_graeca/download_script.py
+!16_patrologia_graeca/_source.json
+
+17_modern_magisterium/*
+!17_modern_magisterium/download_script.py
+!17_modern_magisterium/_source.json
+
+# Extracted text output
+text_extraction/extracted/
+
+# Token count state file (large)
+stats/.tokenize_state.json
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Logs and runtime artifacts
+*.log
+download_log.txt
+nohup.out
+logs/
+_debug/
+
+# Backup files
+*.bak
+*.orig
+*.part
+
+# One-time utility scripts (not part of the corpus)
+seed_lending_log.py
+probe_*.py
+search_*.py
+completion_audit.py
+
+# (Task 17 copyrighted content is already excluded above with all task folders)
+
+# Resume state files
+.download_state.json
+*/.download_state.json
+
+# Task 18 extraction artifacts
+text_extraction/extract_text.log
+text_extraction/extracted/_extraction_summary.json
+
+# Internal build documentation (not for distribution)
+CatholicCorpus_Cowork_Prompts_v2.1.md
+PROJECT_DEBRIEF.md
+
+# Website source (separate repo)
+_website/
+
+# Auto-memory / Cowork session artifacts
+.auto-memory/
+.claude/
