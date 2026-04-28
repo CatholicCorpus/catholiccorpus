@@ -1,10 +1,10 @@
 # CatholicCorpus — Build Summary
 
-_Generated: 2026-04-19 07:39:58 CDT_
+_Generated: 2026-04-28 17:53:44 CDT_
 
 ## Totals
 
-- **Total files:** 73,110
+- **Total files:** 73,111
 - **Content files (.pdf/.epub/.txt/.html/etc.):** 67,772
 - **Total size:** 35.9 GB
 
@@ -13,7 +13,7 @@ _Generated: 2026-04-19 07:39:58 CDT_
 | Task | Files | Content | Size |
 |------|------:|--------:|-----:|
 | 01_git_repos | 5934 | 4668 | 3.4 GB |
-| 02_corpus_corporum | 29975 | 29820 | 4.2 GB |
+| 02_corpus_corporum | 29976 | 29820 | 4.2 GB |
 | 03_gutenberg | 18 | 18 | 9.0 MB |
 | 04_direct_downloads | 1482 | 1244 | 42.1 MB |
 | 05_ccel | 61 | 61 | 691.2 MB |
@@ -77,7 +77,7 @@ _Generated: 2026-04-19 07:39:58 CDT_
 | Thomas Aquinas | 228 | 228 | 122.7 MB |
 | Versiones latinae | 33 | 33 | 3.8 MB |
 | _debug | 3 | 3 | 40.5 KB |
-| _root | 4 | 4 | 132.5 KB |
+| _root | 5 | 4 | 134.7 KB |
 | noscemus | 6 | 6 | 1.1 MB |
 
 ### 03_gutenberg

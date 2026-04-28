@@ -428,18 +428,25 @@ def download_collection(session, collection_path, collection_name, output_dir, s
             continue
 
         safe_name = sanitize_filename(text["title"])
-        xml_path = output_dir / f"{safe_name}.xml"
+
+        # Organize into alphabetical subfolders (A/, B/, C/, etc.)
+        # to comply with Hugging Face's 10,000 files per directory limit.
+        first_letter = safe_name[0].upper() if safe_name and safe_name[0].isalpha() else "_other"
+        text_output_dir = output_dir / first_letter
+        text_output_dir.mkdir(parents=True, exist_ok=True)
+
+        xml_path = text_output_dir / f"{safe_name}.xml"
 
         logger.info(f"\n[{i}/{len(texts)}] {text['title']}")
         logger.info(f"  idno: {idno}, estimated words: {text.get('word_count', '?')}")
 
         if download_text_xml(session, idno, xml_path):
             # Also try to get the POS-tagged version
-            pos_path = output_dir / f"{safe_name}.pos.xml"
+            pos_path = text_output_dir / f"{safe_name}.pos.xml"
             download_text_pos_xml(session, idno, pos_path)
 
             # Create sidecar
-            create_sidecar(text, output_dir, collection_name)
+            create_sidecar(text, text_output_dir, collection_name)
 
             state["downloaded"].append(idno)
             downloaded += 1
