@@ -1,9 +1,10 @@
-# Text Extraction (Status: Code Included — Not Yet Run)
+# Text Extraction (v1.1 — Shipped)
 
-> **Note:** This extraction pipeline is included in the initial release for community review.
-> The extracted text layer has **not yet been generated**. To produce it, run the script
-> below on your local copy of the corpus. A pre-built extracted text layer will be published
-> in a future release.
+> **The extracted text layer is available on Hugging Face:**
+> [`CatholicCorpus/catholiccorpus-text`](https://huggingface.co/datasets/CatholicCorpus/catholiccorpus-text)
+> — 47,407 plain text files, 5.7 GB, 2.64 billion GPT-2 tokens.
+>
+> You can also re-run the extraction yourself on the raw corpus using the script below.
 
 Extracts plain text from all content files across Tasks 01–17, producing an NLP-ready text layer for the entire CatholicCorpus.
 
@@ -71,22 +72,27 @@ text_extraction/
   extract_text.log            # Full log
 ```
 
-## Runtime estimates
+## Runtime
 
-| Component | Files | Estimated time |
-|-----------|------:|---------------|
-| TEI XML (Task 02) | ~15,000 | ~10 minutes |
+Extraction ran in approximately 6 hours on an M1 MacBook Air (8 GB RAM):
+
+| Component | Files | Time |
+|-----------|------:|------|
+| TEI XML (Task 02) | 9,945 | ~8 minutes |
 | TXT files | ~33,000 | ~2 minutes |
 | HTML/HTM | ~3,000 | ~5 minutes |
-| PDFs | ~450 | ~30-60 minutes |
+| PDFs | ~450 | ~5.5 hours |
 | EPUBs | ~157 | ~10 minutes |
-| **Total** | **~51,000** | **~1-2 hours** |
+| **Total** | **47,407** | **~6 hours** |
 
 ## Known limitations
 
 - **Scanned PDFs**: pdfplumber extracts embedded text layers but cannot OCR. Some older archive.org PDFs may yield empty or garbled text. These are logged as "empty" in the summary.
-- **Oversized PDFs** (>200 MB): Skipped to avoid memory issues. These are primarily high-resolution liturgical facsimiles.
+- **Oversized PDFs** (>200 MB): 5 files skipped to avoid memory issues — see [EXTRACTION_GAPS.md](EXTRACTION_GAPS.md) for details.
+- **115 empty extractions**: Image-only scans or non-prose XML files that produced no usable text.
 - **GABC files** (Gregorian chant notation): Not extracted — these are structured music notation, not prose text.
+
+These gaps are targeted for the **v1.2 OCR Enhancement** milestone (Tesseract OCR + chunked processing for large files).
 
 ## Contributing
 
